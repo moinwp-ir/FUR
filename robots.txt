@@ -1,0 +1,8 @@
+# robots.txt — MoinWP
+User-agent: *
+Allow: /
+Disallow: /pages/auth/
+Disallow: /api/
+
+# Sitemap
+Sitemap: https://moinwp.ir/sitemap.xml

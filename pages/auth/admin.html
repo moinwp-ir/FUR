@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#393E46" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>پنل ادمین | MoinWP</title>
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="../../css/pages.css" />
+</head>
+<body>
+  <div id="preloader" class="preloader"><div class="preloader-spinner"></div></div>
+  <div id="scrollProgress" class="scroll-progress"></div>
+
+  <header id="siteHeader" class="header">
+    <div class="container header__inner">
+      <a href="../../index.html" class="logo"><span class="logo__mark">M</span><span class="logo__text">MoinWP</span></a>
+      <nav id="mainNav" class="nav">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="../../index.html" class="nav__link" data-i18n="nav.home">صفحه اصلی</a></li>
+          <li class="nav__item nav__item--has-dropdown"><a href="../portfolio/index.html" class="nav__link" data-i18n="nav.portfolio">نمونه کارها</a><ul class="dropdown"><li><a href="../portfolio/wordpress.html" data-i18n="nav.portfolio.wordpress">وردپرس</a></li><li><a href="../portfolio/elementor.html" data-i18n="nav.portfolio.elementor">المنتور</a></li><li><a href="../portfolio/coding.html" data-i18n="nav.portfolio.coding">کدنویسی</a></li><li><a href="../portfolio/python.html" data-i18n="nav.portfolio.python">پایتون</a></li><li><a href="../portfolio/logo.html" data-i18n="nav.portfolio.logo">لوگو</a></li></ul></li>
+          <li class="nav__item nav__item--has-dropdown"><a href="../library/index.html" class="nav__link" data-i18n="nav.library">کتابخانه</a><ul class="dropdown"><li><a href="../library/svg.html" data-i18n="nav.library.svg">آیکون SVG</a></li><li><a href="../library/png.html" data-i18n="nav.library.png">آیکون PNG</a></li></ul></li>
+          <li class="nav__item nav__item--has-dropdown"><a href="../education/index.html" class="nav__link" data-i18n="nav.education">آموزش</a><ul class="dropdown"><li><a href="../education/free.html" data-i18n="nav.education.free">آموزش رایگان</a></li></ul></li>
+          <li class="nav__item nav__item--has-dropdown"><a href="../about/index.html" class="nav__link" data-i18n="nav.about">درباره ما</a><ul class="dropdown"><li><a href="../about/contact.html" data-i18n="nav.about.contact">تماس با ما</a></li></ul></li>
+        </ul>
+      </nav>
+      <div class="header__actions">
+        <button id="langSwitcher" class="icon-btn"><span class="lang-switcher__current">FA</span><span class="lang-switcher__sep">|</span><span class="lang-switcher__alt">EN</span></button>
+        <button id="themeToggle" class="icon-btn"><svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg><svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+        <button id="menuToggle" class="menu-toggle"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Admin Login Gate -->
+    <div class="auth-wrap" id="adminGate">
+      <div class="auth-wrap__bg"><div class="hero__blob hero__blob--1"></div><div class="hero__blob hero__blob--2"></div></div>
+      <div class="auth-card">
+        <div class="auth-card__logo"><a href="../../index.html" class="logo"><span class="logo__mark">M</span><span class="logo__text">MoinWP</span></a></div>
+        <span class="admin-badge" style="display:inline-flex;margin:0 auto 20px"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> <span data-i18n="nav.admin">پنل ادمین</span></span>
+        <h2 class="auth-card__title" data-i18n="nav.admin">ورود ادمین</h2>
+        <p class="auth-card__subtitle">کد تایید به ربات تلگرام ادمین ارسال می‌شود</p>
+
+        <div id="adminFeedback" class="form-feedback"></div>
+
+        <!-- Step 1: Admin email -->
+        <div id="adminStep1">
+          <div class="form-group">
+            <label class="form-label"><span data-i18n="auth.email">ایمیل ادمین</span> <span class="req">*</span></label>
+            <input type="email" id="adminEmail" class="form-control" dir="ltr" placeholder="admin@moinwp.ir" />
+          </div>
+          <div class="form-submit"><button class="btn btn--primary btn--lg" id="adminSendOtp" data-i18n="auth.sendOtp">ارسال کد به تلگرام</button></div>
+        </div>
+
+        <!-- Step 2: OTP -->
+        <div id="adminStep2" style="display:none">
+          <p class="auth-card__subtitle">کد ۷ رقمی ارسال شده به تلگرام را وارد کنید</p>
+          <div class="otp-inputs" id="adminOtpInputs">
+            <input type="text" maxlength="1" inputmode="numeric" /><input type="text" maxlength="1" inputmode="numeric" /><input type="text" maxlength="1" inputmode="numeric" /><input type="text" maxlength="1" inputmode="numeric" /><input type="text" maxlength="1" inputmode="numeric" /><input type="text" maxlength="1" inputmode="numeric" /><input type="text" maxlength="1" inputmode="numeric" />
+          </div>
+          <div class="form-submit"><button class="btn btn--primary btn--lg" id="adminVerify" data-i18n="auth.verify">تایید</button></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Admin Dashboard (hidden until verified) -->
+    <div class="dash-wrap" id="adminPanel" style="display:none">
+      <div class="container">
+        <div class="dash-head">
+          <div>
+            <h1 class="dash-head__title"><span class="admin-badge"><span data-i18n="nav.admin">پنل ادمین</span></span></h1>
+            <p style="color:var(--text-secondary)">داشبورد مدیریت MoinWP</p>
+          </div>
+          <div class="dash-head__user">
+            <div class="dash-avatar">A</div>
+            <button class="btn btn--ghost btn--sm" id="adminLogout" data-i18n="auth.login">خروج</button>
+          </div>
+        </div>
+
+        <!-- Stats -->
+        <div class="dash-stats">
+          <div class="dash-stat"><div class="dash-stat__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div><div class="dash-stat__num" data-count="156">0</div><div class="dash-stat__label">کاربران</div></div>
+          <div class="dash-stat"><div class="dash-stat__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/></svg></div><div class="dash-stat__num" data-count="8">0</div><div class="dash-stat__label">نمونه‌کارها</div></div>
+          <div class="dash-stat"><div class="dash-stat__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><div class="dash-stat__num" data-count="42">0</div><div class="dash-stat__label">نظرات</div></div>
+          <div class="dash-stat"><div class="dash-stat__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div><div class="dash-stat__num" data-count="23">0</div><div class="dash-stat__label">سفارش‌ها</div></div>
+        </div>
+
+        <!-- Management panels -->
+        <div class="dash-panel">
+          <h2 class="dash-panel__title"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/></svg> مدیریت محتوا</h2>
+          <div class="about-cards">
+            <div class="about-card"><div class="about-card__icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/></svg></div><p class="about-card__title">نمونه‌کارها</p><a href="#" class="btn btn--ghost btn--sm">CRUD</a></div>
+            <div class="about-card"><div class="about-card__icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/></svg></div><p class="about-card__title">آموزش‌ها</p><a href="#" class="btn btn--ghost btn--sm">CRUD</a></div>
+            <div class="about-card"><div class="about-card__icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div><p class="about-card__title">کتابخانه</p><a href="#" class="btn btn--ghost btn--sm">CRUD</a></div>
+          </div>
+        </div>
+
+        <div class="dash-panel">
+          <h2 class="dash-panel__title"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> سفارش‌های اخیر</h2>
+          <div class="empty-state" style="padding:24px"><p class="empty-state__text">سفارش‌های دریافتی از فرم تماس اینجا نمایش داده می‌شوند.</p></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <button id="backToTop" class="back-to-top"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg></button>
+
+  <script src="../../js/i18n.js"></script>
+  <script src="../../js/dark-mode.js"></script>
+  <script src="../../js/navigation.js"></script>
+  <script src="../../js/animations.js"></script>
+  <script src="../../js/auth.js"></script>
+  <script src="../../js/admin.js"></script>
+  <script src="../../js/app.js"></script>
+</body>
+</html>

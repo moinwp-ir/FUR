@@ -1,0 +1,39 @@
+# Cloudflare Wrangler Config — MoinWP
+# Docs: https://developers.cloudflare.com/workers/wrangler/configuration/
+
+name = "moinwp-api"
+main = "worker/index.js"
+compatibility_date = "2024-12-01"
+account_id = "YOUR_ACCOUNT_ID" # ← replace
+
+# Static site hosting via Pages is used for the frontend.
+# This Worker serves the API endpoints (/api/*).
+
+# ---- D1 Database ----
+[[d1_databases]]
+binding = "DB"
+database_name = "moinwp-db"
+database_id = "YOUR_D1_DATABASE_ID" # ← replace after `wrangler d1 create moinwp-db`
+
+# ---- KV Namespaces ----
+[[kv_namespaces]]
+binding = "SESSIONS"
+id = "YOUR_KV_SESSIONS_ID" # ← replace after `wrangler kv namespace create SESSIONS`
+
+[[kv_namespaces]]
+binding = "OTP"
+id = "YOUR_KV_OTP_ID" # ← replace after `wrangler kv namespace create OTP`
+
+[[kv_namespaces]]
+binding = "RATE"
+id = "YOUR_KV_RATE_ID" # ← replace after `wrangler kv namespace create RATE`
+
+# ---- Environment Variables (non-secret) ----
+[vars]
+SITE_URL = "https://moinwp.ir"
+ADMIN_TELEGRAM_ID = "YOUR_ADMIN_TELEGRAM_CHAT_ID" # ← numeric chat id
+
+# ---- Secret bindings (set via: wrangler secret put <NAME>) ----
+# TELEGRAM_BOT_TOKEN  — Telegram bot token for admin OTP + contact notifications
+# RESEND_API_KEY      — (optional) Resend key for transactional email if not using Email Routing
+# JWT_SECRET          — secret for signing session tokens

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://moinwp.ir/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+
+  <!-- Portfolio -->
+  <url><loc>https://moinwp.ir/pages/portfolio/index.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://moinwp.ir/pages/portfolio/wordpress.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://moinwp.ir/pages/portfolio/elementor.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://moinwp.ir/pages/portfolio/coding.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://moinwp.ir/pages/portfolio/python.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://moinwp.ir/pages/portfolio/logo.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+
+  <!-- Library -->
+  <url><loc>https://moinwp.ir/pages/library/index.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://moinwp.ir/pages/library/svg.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://moinwp.ir/pages/library/png.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+
+  <!-- Education -->
+  <url><loc>https://moinwp.ir/pages/education/index.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://moinwp.ir/pages/education/free.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+
+  <!-- About -->
+  <url><loc>https://moinwp.ir/pages/about/index.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://moinwp.ir/pages/about/contact.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+</urlset>

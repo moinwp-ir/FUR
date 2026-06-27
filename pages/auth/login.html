@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#393E46" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>ورود / ثبت‌نام | MoinWP</title>
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="../../css/pages.css" />
+</head>
+<body data-auth-mode="login">
+  <div id="preloader" class="preloader"><div class="preloader-spinner"></div></div>
+  <div id="scrollProgress" class="scroll-progress"></div>
+
+  <header id="siteHeader" class="header">
+    <div class="container header__inner">
+      <a href="../../index.html" class="logo"><span class="logo__mark">M</span><span class="logo__text">MoinWP</span></a>
+      <nav id="mainNav" class="nav">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="../../index.html" class="nav__link" data-i18n="nav.home">صفحه اصلی</a></li>
+          <li class="nav__item nav__item--has-dropdown">
+            <a href="../portfolio/index.html" class="nav__link" data-i18n="nav.portfolio">نمونه کارها</a>
+            <ul class="dropdown"><li><a href="../portfolio/wordpress.html" data-i18n="nav.portfolio.wordpress">وردپرس</a></li><li><a href="../portfolio/elementor.html" data-i18n="nav.portfolio.elementor">المنتور</a></li><li><a href="../portfolio/coding.html" data-i18n="nav.portfolio.coding">کدنویسی</a></li><li><a href="../portfolio/python.html" data-i18n="nav.portfolio.python">پایتون</a></li><li><a href="../portfolio/logo.html" data-i18n="nav.portfolio.logo">لوگو</a></li></ul>
+          </li>
+          <li class="nav__item nav__item--has-dropdown">
+            <a href="../library/index.html" class="nav__link" data-i18n="nav.library">کتابخانه</a>
+            <ul class="dropdown"><li><a href="../library/svg.html" data-i18n="nav.library.svg">آیکون SVG</a></li><li><a href="../library/png.html" data-i18n="nav.library.png">آیکون PNG</a></li></ul>
+          </li>
+          <li class="nav__item nav__item--has-dropdown">
+            <a href="../education/index.html" class="nav__link" data-i18n="nav.education">آموزش</a>
+            <ul class="dropdown"><li><a href="../education/free.html" data-i18n="nav.education.free">آموزش رایگان</a></li></ul>
+          </li>
+          <li class="nav__item nav__item--has-dropdown">
+            <a href="../about/index.html" class="nav__link" data-i18n="nav.about">درباره ما</a>
+            <ul class="dropdown"><li><a href="../about/contact.html" data-i18n="nav.about.contact">تماس با ما</a></li></ul>
+          </li>
+        </ul>
+      </nav>
+      <div class="header__actions">
+        <button id="langSwitcher" class="icon-btn"><span class="lang-switcher__current">FA</span><span class="lang-switcher__sep">|</span><span class="lang-switcher__alt">EN</span></button>
+        <button id="themeToggle" class="icon-btn"><svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg><svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+        <button id="menuToggle" class="menu-toggle"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="auth-wrap">
+      <div class="auth-wrap__bg">
+        <div class="hero__blob hero__blob--1"></div>
+        <div class="hero__blob hero__blob--2"></div>
+      </div>
+
+      <div class="auth-card">
+        <div class="auth-card__logo">
+          <a href="../../index.html" class="logo"><span class="logo__mark">M</span><span class="logo__text">MoinWP</span></a>
+        </div>
+
+        <!-- Tabs -->
+        <div class="auth-tabs">
+          <button class="auth-tab active" data-auth-tab="login" data-i18n="auth.login">ورود</button>
+          <button class="auth-tab" data-auth-tab="register" data-i18n="auth.register">ثبت‌نام</button>
+        </div>
+
+        <!-- Step 1: Email -->
+        <div id="authStep1">
+          <h2 class="auth-card__title" id="authTitle" data-i18n="auth.login">ورود</h2>
+          <p class="auth-card__subtitle" id="authSubtitle" data-i18n="auth.email">ایمیل</p>
+
+          <div id="authFeedback" class="form-feedback"></div>
+
+          <form id="authForm">
+            <div class="form-group">
+              <label class="form-label" for="authName"><span data-i18n="contact.name">نام</span> <span class="req">*</span></label>
+              <input type="text" id="authName" class="form-control" style="display:none" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="authEmail"><span data-i18n="auth.email">ایمیل</span> <span class="req">*</span></label>
+              <input type="email" id="authEmail" class="form-control" dir="ltr" placeholder="example@email.com" required />
+              <span class="form-error" data-i18n="contactPage.form.err.email">لطفاً یک ایمیل معتبر وارد کنید</span>
+            </div>
+            <div class="form-group" id="passwordGroup" style="display:none">
+              <label class="form-label" for="authPassword"><span data-i18n="auth.password">رمز عبور</span> <span class="req">*</span></label>
+              <input type="password" id="authPassword" class="form-control" dir="ltr" />
+            </div>
+            <div class="form-submit">
+              <button type="submit" class="btn btn--primary btn--lg" id="authSubmit" data-i18n="auth.sendOtp">ارسال کد تایید</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Step 2: OTP -->
+        <div id="authStep2" style="display:none">
+          <h2 class="auth-card__title" data-i18n="auth.otp">کد تایید</h2>
+          <p class="auth-card__subtitle" data-i18n="auth.otp">کد ۷ رقمی ارسال شده به ایمیل خود را وارد کنید</p>
+
+          <div class="otp-inputs" id="otpInputs">
+            <input type="text" maxlength="1" inputmode="numeric" aria-label="OTP 1" />
+            <input type="text" maxlength="1" inputmode="numeric" aria-label="OTP 2" />
+            <input type="text" maxlength="1" inputmode="numeric" aria-label="OTP 3" />
+            <input type="text" maxlength="1" inputmode="numeric" aria-label="OTP 4" />
+            <input type="text" maxlength="1" inputmode="numeric" aria-label="OTP 5" />
+            <input type="text" maxlength="1" inputmode="numeric" aria-label="OTP 6" />
+            <input type="text" maxlength="1" inputmode="numeric" aria-label="OTP 7" />
+          </div>
+
+          <div class="form-submit">
+            <button type="button" class="btn btn--primary btn--lg" id="otpVerify" data-i18n="auth.verify">تایید</button>
+          </div>
+
+          <p class="resend-timer">
+            <span data-i18n="auth.resend">ارسال مجدد</span> <span id="resendCountdown" dir="ltr">60</span>s
+            <button id="resendBtn" disabled data-i18n="auth.resend">ارسال مجدد</button>
+          </p>
+          <p class="resend-timer"><a href="#" id="changeEmail" style="color:var(--brand-main)" data-i18n="common.back">بازگشت</a></p>
+        </div>
+
+        <div class="auth-footer">
+          <p id="authSwitchText"><span data-i18n="auth.noAccount">حساب کاربری ندارید؟</span> <a href="#" id="switchMode" data-i18n="auth.register">ثبت‌نام</a></p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <button id="backToTop" class="back-to-top"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg></button>
+
+  <script src="../../js/i18n.js"></script>
+  <script src="../../js/dark-mode.js"></script>
+  <script src="../../js/navigation.js"></script>
+  <script src="../../js/animations.js"></script>
+  <script src="../../js/auth.js"></script>
+  <script src="../../js/app.js"></script>
+</body>
+</html>
